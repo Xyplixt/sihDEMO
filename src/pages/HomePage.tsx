@@ -1,76 +1,87 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
-import { 
-  Brain, 
-  Users, 
-  Shield, 
-  Clock, 
-  Star, 
+import React from "react";
+import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+import mental from "../assets/mental.webp";
+import {
+  Brain,
+  Users,
+  Shield,
+  Clock,
+  Star,
   BookOpen,
   Heart,
   CheckCircle,
   ChevronRight,
-  Quote
-} from 'lucide-react';
+  Quote,
+} from "lucide-react";
 
 const HomePage: React.FC = () => {
   const features = [
     {
       icon: Brain,
-      title: 'Stress Assessments',
-      description: 'Comprehensive evaluation tools to identify and track your stress levels across different life areas.',
-      color: 'from-pastel-blue to-blue-100'
+      title: "Stress Assessments",
+      description:
+        "Comprehensive evaluation tools to identify and track your stress levels across different life areas.",
+      color: "from-pastel-blue to-blue-100",
     },
     {
       icon: Users,
-      title: 'Community Support',
-      description: 'Connect with peers who understand your challenges and share experiences in a safe environment.',
-      color: 'from-pastel-mint to-green-100'
+      title: "Community Support",
+      description:
+        "Connect with peers who understand your challenges and share experiences in a safe environment.",
+      color: "from-pastel-mint to-green-100",
     },
     {
       icon: Shield,
-      title: 'Privacy First',
-      description: 'Your mental health data is completely secure and confidential with enterprise-level protection.',
-      color: 'from-pastel-lavender to-purple-100'
+      title: "Privacy First",
+      description:
+        "Your mental health data is completely secure and confidential with enterprise-level protection.",
+      color: "from-pastel-lavender to-purple-100",
     },
     {
       icon: Clock,
-      title: '24/7 Resources',
-      description: 'Access mental health tools, resources, and support whenever you need them, day or night.',
-      color: 'from-pastel-peach to-orange-100'
-    }
+      title: "24/7 Resources",
+      description:
+        "Access mental health tools, resources, and support whenever you need them, day or night.",
+      color: "from-pastel-peach to-orange-100",
+    },
   ];
 
   const testimonials = [
     {
-      name: 'Sarah Chen',
-      role: 'Graduate Student',
-      content: 'MindCare helped me manage my anxiety during thesis writing. The stress assessments really opened my eyes to patterns I never noticed.',
-      avatar: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=2',
-      rating: 5
+      name: "Sarah Chen",
+      role: "Graduate Student",
+      content:
+        "MindCare helped me manage my anxiety during thesis writing. The stress assessments really opened my eyes to patterns I never noticed.",
+      avatar:
+        "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=2",
+      rating: 5,
     },
     {
-      name: 'Marcus Johnson',
-      role: 'Undergraduate',
-      content: 'The community feature is amazing. Knowing I\'m not alone in my struggles has made such a difference in my mental health journey.',
-      avatar: 'https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=2',
-      rating: 5
+      name: "Marcus Johnson",
+      role: "Undergraduate",
+      content:
+        "The community feature is amazing. Knowing I'm not alone in my struggles has made such a difference in my mental health journey.",
+      avatar:
+        "https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=2",
+      rating: 5,
     },
     {
-      name: 'Emily Rodriguez',
-      role: 'PhD Candidate',
-      content: 'The resources and tools are incredibly helpful. I use the platform daily to check in with my mental health and find new coping strategies.',
-      avatar: 'https://images.pexels.com/photos/1036623/pexels-photo-1036623.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=2',
-      rating: 5
-    }
+      name: "Emily Rodriguez",
+      role: "PhD Candidate",
+      content:
+        "The resources and tools are incredibly helpful. I use the platform daily to check in with my mental health and find new coping strategies.",
+      avatar:
+        "https://images.pexels.com/photos/1036623/pexels-photo-1036623.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=2",
+      rating: 5,
+    },
   ];
 
   const stats = [
-    { number: '10K+', label: 'Students Supported' },
-    { number: '95%', label: 'Report Improvement' },
-    { number: '24/7', label: 'Available Support' },
-    { number: '500+', label: 'Universities' }
+    { number: "10K+", label: "Students Supported" },
+    { number: "95%", label: "Report Improvement" },
+    { number: "24/7", label: "Available Support" },
+    { number: "500+", label: "Universities" },
   ];
 
   return (
@@ -85,19 +96,25 @@ const HomePage: React.FC = () => {
               transition={{ duration: 0.8 }}
             >
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-800 leading-tight mb-6">
-                Your Mental Health{' '}
+                Your Mental Health{" "}
                 <span className="text-primary-600">Matters</span>
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                A comprehensive platform designed specifically for students in higher education. 
-                Get personalized stress assessments, connect with supportive communities, and access 
-                professional mental health resources.
+                A comprehensive platform designed specifically for students in
+                higher education. Get personalized stress assessments, connect
+                with supportive communities, and access professional mental
+                health resources.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/signup" className="btn-primary text-center">
                   Get Started
                 </Link>
-                <a href="https://en.wikipedia.org/wiki/Mental_health" target="_blank" rel="noopener noreferrer" className="btn-secondary text-center">
+                <a
+                  href="https://en.wikipedia.org/wiki/Mental_health"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary text-center"
+                >
                   Learn More
                 </a>
               </div>
@@ -111,7 +128,8 @@ const HomePage: React.FC = () => {
             >
               <div className="relative z-10 rounded-2xl shadow-2xl overflow-hidden">
                 <img
-                  src="mindscape.jpg"
+                  // src="mindscape.jpg"
+                  src={mental}
                   alt="MindScape Platform"
                   className="w-full h-auto object-cover"
                 />
@@ -160,8 +178,9 @@ const HomePage: React.FC = () => {
               Comprehensive Mental Health Support
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our platform combines evidence-based assessments, peer support, and professional resources 
-              to create a holistic approach to student mental wellness.
+              Our platform combines evidence-based assessments, peer support,
+              and professional resources to create a holistic approach to
+              student mental wellness.
             </p>
           </motion.div>
 
@@ -176,7 +195,9 @@ const HomePage: React.FC = () => {
                 whileHover={{ y: -5 }}
                 className="card p-8"
               >
-                <div className={`w-12 h-12 bg-gradient-to-br ${feature.color} rounded-lg flex items-center justify-center mb-6`}>
+                <div
+                  className={`w-12 h-12 bg-gradient-to-br ${feature.color} rounded-lg flex items-center justify-center mb-6`}
+                >
                   <feature.icon className="w-6 h-6 text-gray-700" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-800 mb-3">
@@ -230,13 +251,20 @@ const HomePage: React.FC = () => {
                     className="w-12 h-12 rounded-full object-cover"
                   />
                   <div>
-                    <div className="font-semibold text-gray-800">{testimonial.name}</div>
-                    <div className="text-sm text-gray-500">{testimonial.role}</div>
+                    <div className="font-semibold text-gray-800">
+                      {testimonial.name}
+                    </div>
+                    <div className="text-sm text-gray-500">
+                      {testimonial.role}
+                    </div>
                   </div>
                 </div>
                 <div className="flex mt-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 text-yellow-400 fill-current" />
+                    <Star
+                      key={i}
+                      className="w-4 h-4 text-yellow-400 fill-current"
+                    />
                   ))}
                 </div>
               </motion.div>
@@ -258,7 +286,8 @@ const HomePage: React.FC = () => {
               Ready to Take Control of Your Mental Health?
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Join thousands of students who are already improving their well-being with MindScape.
+              Join thousands of students who are already improving their
+              well-being with MindScape.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link
@@ -282,3 +311,4 @@ const HomePage: React.FC = () => {
 };
 
 export default HomePage;
+
